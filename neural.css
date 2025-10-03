@@ -1,0 +1,124 @@
+body{
+background: linear-gradient(135deg, #974894, #7209b7, #99417f);
+}
+
+.navbar{
+   /* background: linear-gradient(135deg, #3a0ca3, #7209b7, #f72585); */
+    color: white;
+    padding: 5px;
+    text-align: center;
+    margin: 5px;
+    border: 3px solid rgb(172, 106, 149);
+    border-radius: 10px;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    backdrop-filter: blur(16px);
+    box-shadow: 10px rgb(183, 156, 182);
+}
+.navbar h1{
+     text-transform: uppercase;
+     font-size: 1.5rem;
+     color: white;
+     text-shadow: 10px solid yellow;
+     font-weight:bolder;
+     letter-spacing: 2px;
+     font: normal;
+     backdrop-filter: blur(16px);
+     /* text-size-adjust:auto; */
+     /* background-color: #3a0ca3; */
+}
+
+
+.navbar button{
+    background-color: rgb(141, 63, 161);
+    color: white;
+    padding: 15px;
+    gap: 15px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: medium;
+    display: flex;
+    text-transform: capitalize;
+    font-weight: 500;
+    justify-content: space-between;
+    transition: 0.3s ease;
+
+}
+.navbar button:hover{
+    background-color: rgb(175, 75, 191);
+    color: rgb(234, 227, 227);
+}
+
+.main-content {
+    margin: 20px;
+    padding: 20px;
+    text-align: center; 
+    align-items: center;
+    /* background: linear-gradient(135deg, #3a0ca3, #7209b7, #f72585);  */
+    height: 300px;
+    line-height: 1.6;
+    font-size: 1.2rem;
+     /* max-width: 700px; */
+    justify-content: center;
+}
+.main-content h2{
+    color: rgb(229, 197, 197);
+    font-size: large;
+    text-shadow: 5px solid lightblue;
+    font-style:normal;
+    text-transform: uppercase;
+    justify-content:space-evenly;
+}
+.main-content h3{
+    color:white;
+    font-size: 3.5rem;
+    font-style:normal;
+    text-transform: uppercase;
+    font-weight: bolder;
+    justify-content: space-between;
+    text-shadow: 0 0 20px rgb(255, 255, 255);
+}
+
+p{
+    font-size: medium;
+    color: rgb(215, 201, 215);
+    text-align: center;
+    /* line-height: 1.6; */
+    text-transform: capitalize;
+    justify-content: center;
+}
+
+
+.bodytable{
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    padding: 20px;
+    /* border-radius: 10px;
+    border: 5px solid rgb(182, 66, 185); */
+    text-align: center;
+    gap: 100px;
+   /* background: linear-gradient(135deg, #3a0ca3, #7209b7, #f72585); */
+   
+}
+
+.bodytable button{
+    background-color: rgb(141, 63, 161);    
+    color: white;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: medium;
+    gap: 10px;
+    text-align: center;
+    align-items: center;
+    font-weight: bolder;
+    
+    
+}
+.bodytable button:hover{
+    background-color: rgb(175, 75, 191);
+    color: rgb(248, 244, 244);
+}
